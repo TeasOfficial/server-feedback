@@ -1,0 +1,37 @@
+name: "连接与性能"
+description: "进不去、掉线、延迟高或全服卡顿"
+title: "【连接】"
+labels: ["连接与性能"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **提交后所有人都能看到。** 请先遮住截图和日志里的 IP 地址、联系方式和登录信息。涉及举报、账号隐私或安全漏洞，请通过[组织主页](https://github.com/TeasOfficial)上的邮箱私下联系。
+  - type: input
+    id: server
+    attributes:
+      label: "游戏和服务器"
+      placeholder: "比如 CS:S 连跳服。记不清服名时，写游戏和玩法也可以。"
+    validations:
+      required: true
+  - type: textarea
+    id: symptoms
+    attributes:
+      label: "你遇到了什么情况？"
+      placeholder: "选服时看得到服务器，进度条走到一半就提示连接超时。可以贴出报错原文或截图。"
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: "大约什么时候发生的？"
+      placeholder: "12 月 26 日晚上 8 点左右（北京时间），持续了约 10 分钟。"
+    validations:
+      required: false
+  - type: textarea
+    id: scope
+    attributes:
+      label: "还有哪些线索？"
+      placeholder: "同服的朋友也掉线了，换地图后恢复。也可以写大致地区和运营商，无需提供 IP。"
+    validations:
+      required: false

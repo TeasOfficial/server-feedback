@@ -1,0 +1,30 @@
+name: "改进建议"
+description: "推荐地图、新玩法，或建议调整平衡和游戏体验"
+title: "【建议】"
+labels: ["改进建议"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **提交后所有人都能看到。** 请先遮住截图和日志里的 IP 地址、联系方式和登录信息。涉及举报、账号隐私或安全漏洞，请通过[组织主页](https://github.com/TeasOfficial)上的邮箱私下联系。
+  - type: input
+    id: server
+    attributes:
+      label: "建议适用于哪个游戏或服务器？"
+      placeholder: "CS:S 连跳服、某张地图，或所有服务器。"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "你希望做什么改动？"
+      placeholder: "在换图投票里显示地图难度，方便刚开始玩的玩家选图。"
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: "这会帮到谁？还有哪些细节？"
+      placeholder: "可以描述你碰到的场景，或贴上公开的地图链接、示意图。"
+    validations:
+      required: false

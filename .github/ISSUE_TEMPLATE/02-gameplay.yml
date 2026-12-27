@@ -1,0 +1,37 @@
+name: "玩法与功能"
+description: "地图、指令、插件或模组没有按预期工作"
+title: "【玩法】"
+labels: ["玩法与功能"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **提交后所有人都能看到。** 请先遮住截图和日志里的 IP 地址、联系方式和登录信息。涉及举报、账号隐私或安全漏洞，请通过[组织主页](https://github.com/TeasOfficial)上的邮箱私下联系。
+  - type: input
+    id: server
+    attributes:
+      label: "游戏和服务器"
+      placeholder: "比如 CS:S 连跳服。记不清服名时，写游戏和玩法也可以。"
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: "做了什么？实际发生了什么？"
+      placeholder: "在连跳服切换地图后，第一次输入 !r 没有回到起点，第二次才生效。"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "还有什么能帮助我们复现？"
+      placeholder: "可以补充地图名、操作步骤、原本期待的结果、出现频率或截图。"
+    validations:
+      required: false
+  - type: input
+    id: time
+    attributes:
+      label: "大约什么时候发生的？"
+      placeholder: "12 月 26 日晚上 8 点左右（北京时间），持续了约 10 分钟。"
+    validations:
+      required: false

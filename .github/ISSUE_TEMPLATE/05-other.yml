@@ -1,0 +1,23 @@
+name: "其他问题"
+description: "玩法咨询、配套网站、资源下载或其他服务器相关反馈"
+title: "【其他】"
+labels: ["其他问题"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **提交后所有人都能看到。** 请先遮住截图和日志里的 IP 地址、联系方式和登录信息。涉及举报、账号隐私或安全漏洞，请通过[组织主页](https://github.com/TeasOfficial)上的邮箱私下联系。
+  - type: input
+    id: server
+    attributes:
+      label: "涉及哪个游戏、服务器或服务？"
+      placeholder: "TeasBHOP 数据站、资源下载站，或填写“不确定”。"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "你想咨询或反馈什么？"
+      placeholder: "我能在游戏里看个人纪录，但不知道去哪里看这次的回放。可以附上相关页面或截图。"
+    validations:
+      required: true
